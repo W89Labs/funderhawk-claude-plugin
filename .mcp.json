@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "funderhawk": { "type": "http", "url": "https://funderhawk.com/mcp" }
+  }
+}

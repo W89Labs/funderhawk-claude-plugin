@@ -1,0 +1,14 @@
+{
+  "name": "funderhawk",
+  "displayName": "FunderHawk",
+  "version": "0.1.1",
+  "description": "Build a nonprofit grant finder with the FunderHawk API, or use Cowork to review grant deadlines and plan this week’s applications.",
+  "author": { "name": "W89 Labs", "email": "info@w89labs.com", "url": "https://funderhawk.com" },
+  "homepage": "https://funderhawk.com/connect",
+  "documentationUrl": "https://funderhawk.com/connect",
+  "supportUrl": "https://funderhawk.com/terms",
+  "privacyPolicyUrl": "https://funderhawk.com/privacy",
+  "termsOfServiceUrl": "https://funderhawk.com/terms",
+  "keywords": ["nonprofit grants", "grant search API", "grant finder", "grant tracker", "federal grants", "state grants", "grant deadlines", "grant eligibility", "foundation research", "IRS Form 990-PF"],
+  "icon": "./assets/icon.png"
+}
