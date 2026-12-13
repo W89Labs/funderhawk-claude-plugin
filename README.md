@@ -1,8 +1,16 @@
 # FunderHawk
 
-Build grant-finding and application workflows with 18 Claude skills and 41 hosted tools. Fifteen tools work without an account. The other 26 use a connected workspace, research access or separate donor permission. A free workspace can save prospects. Paid research draws from the workspace’s allowance.
+**Ask Claude “Find grants for my project.”** Or choose **start-here** from the FunderHawk skills.
 
-| Skill | What you can build | Access |
+Tell Claude who’s applying, what you need and where. For example, “Our Ohio nonprofit needs funding for youth sports. Show me three open grants with deadlines and official links.”
+
+Public searches work without a FunderHawk account. To keep a result, ask “Save the second grant.” If prompted, connect your workspace and return to the same chat. Ask “Show my saved grants” to check the result.
+
+## Other tasks
+
+A free workspace can save prospects. Paid research uses the workspace’s allowance. Donor information requires separate permission.
+
+| Skill | How it helps | Access |
 |---|---|---|
 | Project funding search | Find private programs, government notices and funders from a project description. | Public |
 | Private grants | Check application status, geography, award sizes and the funder’s next step. | Public |
@@ -23,11 +31,6 @@ Build grant-finding and application workflows with 18 Claude skills and 41 hoste
 | Donor records | Read or replace the workspace’s own opted-in relationship records. | Separate donor permission |
 | Donor introductions | Find documented connections to a named foundation. | Research access, workspace opt-in and donor-read permission |
 
-## Try it
+## Sources and access
 
-- “Find private grants for an environmental education nonprofit in New York. Which accept inquiries now?”
-- “I’m building a grant finder for rural hospitals. Show me a Minnesota government notice, its deadline and its application fields.”
-- “Which foundations funded nonprofits like ours? Show the amounts, years and original filings.”
-- “Save the grant we chose as researching. Then turn its application requirements into a checklist.”
-
-Public research returns program or notice identifiers, foundation EINs and source evidence. The FunderHawk developer reference linked from this listing documents the REST API and the hosted connector. Use the workspace sign-in and consent window for saved data. W89 Labs provides the privacy policy, service terms and support through the listing.
+Check the issuer’s requirements before applying. Past awards show giving history. For developer documentation, privacy, terms and support, use the links in the FunderHawk listing.
