@@ -1,7 +1,7 @@
 {
   "name": "funderhawk",
   "displayName": "FunderHawk",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Ask “Find grants for my project.” See who can apply, deadlines and official sources. Search for free and sign in to save a grant.",
   "author": { "name": "W89 Labs", "email": "info@w89labs.com", "url": "https://funderhawk.com" },
   "homepage": "https://funderhawk.com/connect",

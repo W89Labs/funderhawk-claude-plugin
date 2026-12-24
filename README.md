@@ -8,7 +8,7 @@ Public searches work without a FunderHawk account. To keep a result, ask “Save
 
 ## Other tasks
 
-A free workspace can save prospects. Paid research uses the workspace’s allowance. Donor information requires separate permission.
+A free workspace can save prospects. Detailed research comes with Pro. Donor information requires separate permission.
 
 | Skill | How it helps | Access |
 |---|---|---|
@@ -27,7 +27,7 @@ A free workspace can save prospects. Paid research uses the workspace’s allowa
 | Application checklist | Identify documents, submissions and dates for the selected round. | Public program instructions. Detailed government checklist requires research access. |
 | Draft review | Check supplied application text against requirements and word limits. | Research access |
 | Funder outreach | Find the published contact and draft a sourced, unsent question. | Research access |
-| Saved research reports | Prepare a cited brief, outreach draft, critique or checklist on a match. | Workspace research allowance. Each new report uses one unit. |
+| Saved research reports | Prepare a cited brief, outreach draft, critique or checklist on a match. | Included with Pro. Claude asks before it saves a new report. |
 | Donor records | Read or replace the workspace’s own opted-in relationship records. | Separate donor permission |
 | Donor introductions | Find documented connections to a named foundation. | Research access, workspace opt-in and donor-read permission |
 
